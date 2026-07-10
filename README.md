@@ -134,12 +134,6 @@ json
 | `404` | No encontrado |
 | `500` | Error interno |
 
-## 📌 Notas importantes
-
-- El archivo `serviceAccountKey.json` **no debe subirse a GitHub**.
-- Los usuarios de login están fijos en el código (solo demo): `admin@example.com` / `123456`.
-
----
 
 ## 👨‍💻 Autor
 
