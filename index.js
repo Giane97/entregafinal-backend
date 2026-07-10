@@ -1,4 +1,3 @@
-// index.js
 import express from 'express';
 import cors from 'cors';
 import bodyParser from 'body-parser';
@@ -16,11 +15,10 @@ app.use(cors());
 app.use(bodyParser.json());
 app.use(express.json());
 
-// 🔥 RUTAS: authRoutes SIN prefijo, productsRoutes CON prefijo /api
-app.use('/', authRoutes);          // /auth/login
-app.use('/api', productsRoutes);   // /api/products, /api/products/create, etc.
 
-// Ruta de prueba
+app.use('/', authRoutes);          
+app.use('/api', productsRoutes);   
+
 app.get('/up', (req, res) => {
   res.json({ status: 'ok', message: 'Servidor activo' });
 });
