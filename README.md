@@ -107,20 +107,6 @@ Servidor disponible en: http://localhost:3000
 | `POST` | `/api/products/create` | Crea un producto. |
 | `DELETE` | `/api/products/:id` | Elimina un producto. |
 
-
-## 🚨 Códigos de error
-
-| Código | Significado |
-|--------|-------------|
-| `200` | OK |
-| `201` | Creado |
-| `400` | Faltan datos |
-| `401` | Token no enviado |
-| `403` | Token inválido |
-| `404` | No encontrado |
-| `500` | Error interno |
-
-
 ## 👨‍💻 Autor
 
 **Gianella Saravia**  
