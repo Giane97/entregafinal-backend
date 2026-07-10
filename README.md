@@ -26,8 +26,8 @@ npm install
 
 ### 2. Variables de entorno (.env)
 Crear archivo .env en la raíz:
-```bash
-env
+
+```env
 PORT=3000
 JWT_SECRET=mi_clave_secreta
 Credenciales de Firebase
@@ -44,9 +44,8 @@ Credenciales de Firebase
 ### 4. Reglas de Firestore (modo prueba)
 
 En Firebase Console → Firestore → Reglas, pega:
-```bash
 
-javascript
+```javascript
 rules_version = '2';
 service cloud.firestore {
   match /{document=**} {
@@ -70,7 +69,7 @@ src/
 └── middlewares/    # verificación de JWT
 ```
 
-▶️ Uso
+## ▶️ Uso
 # Iniciar servidor
 ```bash
 npm run start
@@ -92,8 +91,7 @@ Servidor disponible en: http://localhost:3000
 
 **Respuesta exitosa:**
 
-```bash
-json
+```json
 {
   "message": "Login exitoso",
   "token": "eyJ..."
@@ -105,23 +103,11 @@ json
 | Método | Ruta | Descripción |
 |--------|------|-------------|
 | `GET` | `/api/products` | Lista todos los productos. |
-| `GET` | `/api/products?category=Zapatillas` | Filtra por categoría (sensible a mayúsculas). |
 | `GET` | `/api/products/:id` | Obtiene un producto por ID. |
 | `POST` | `/api/products/create` | Crea un producto. |
 | `DELETE` | `/api/products/:id` | Elimina un producto. |
 
-**Ejemplo de creación (POST):**
 
-```bash
-
-json
-{
-  "name": "Computadora",
-  "price": 15000.00,
-  "stock": 5,
-  "category": "Computadoras"
-}
-```
 ## 🚨 Códigos de error
 
 | Código | Significado |
